@@ -619,7 +619,7 @@ end
 function CraftSim.INIT:HookToProfessionUnlearnedFunction()
 	-- will be base skill line id
 
-	hooksecurefunc("AbandonSkill", function(skilllineID)
+	hooksecurefunc(C_SkillInfo, "AbandonSkill", function(skilllineID)
 		local professionInfo = C_TradeSkillUI.GetProfessionInfoBySkillLineID(skilllineID)
 		if professionInfo then
 			local crafterUID = CraftSim.UTIL:GetPlayerCrafterUID()
